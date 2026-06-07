@@ -14,13 +14,13 @@ public class LoginPage {
 		PageFactory.initElements(driver, this);
 	}
 
-	@FindBy(id = "userEmail")
+	@FindBy(id = "user_name")
 	WebElement email;
 
-	@FindBy(id = "userPassword")
-	WebElement password;
+	@FindBy(id = "user_password")
+	WebElement password;2
 
-	@FindBy(id = "login")
+	@FindBy(css = "btn btn-success")
 	WebElement loginBtn;
 	
 	public void goTo(String url) {
