@@ -1,5 +1,9 @@
 package mailWorks.Tests;
 
-public class loginTest {
+import mailWorks.TestComponents.BaseTest;
+
+public class loginTest extends BaseTest {
+
+	initializeDriver();
 
 }

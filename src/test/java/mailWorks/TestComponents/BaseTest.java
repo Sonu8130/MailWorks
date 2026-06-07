@@ -10,7 +10,8 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import io.github.bonigarcia.wdm.WebDriverManager;
 
 public class BaseTest {
-WebDriver driver;
+	WebDriver driver;
+
 	public void initializeDriver() throws IOException {
 
 		FileInputStream fis = new FileInputStream(
